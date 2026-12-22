@@ -41,7 +41,6 @@
       "BF stability": true,
       "masses": {
         "scalars": {
-          "canonical_mass_available": true,
           "physical_field_count": 63,
           "levels": [
             {
@@ -155,7 +154,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": true,
           "physical_field_count": 57,
           "levels": [
             {
@@ -297,7 +295,6 @@
       "BF stability": true,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 50,
           "levels": [
             {
@@ -548,7 +545,6 @@
       "BF stability": true,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 56,
           "levels": [
             {
@@ -692,7 +688,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -1230,7 +1225,6 @@
       "BF stability": true,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 46,
           "levels": [
             {
@@ -1544,7 +1538,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -2098,7 +2091,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 44,
           "levels": [
             {
@@ -2445,7 +2437,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 44,
           "levels": [
             {
@@ -2862,7 +2853,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 44,
           "levels": [
             {
@@ -3165,7 +3155,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 44,
           "levels": [
             {
@@ -3610,7 +3599,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 46,
           "levels": [
             {
@@ -3906,7 +3894,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 46,
           "levels": [
             {
@@ -4260,7 +4247,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -4930,7 +4916,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 46,
           "levels": [
             {
@@ -5300,7 +5285,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 45,
           "levels": [
             {
@@ -5726,7 +5710,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 50,
           "levels": [
             {
@@ -5940,7 +5923,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -6617,7 +6599,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 50,
           "levels": [
             {
@@ -6838,7 +6819,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -7476,7 +7456,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 44,
           "levels": [
             {
@@ -7930,7 +7909,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 46,
           "levels": [
             {
@@ -8300,7 +8278,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 46,
           "levels": [
             {
@@ -8670,7 +8647,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -9199,7 +9175,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -9869,7 +9844,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 45,
           "levels": [
             {
@@ -10188,7 +10162,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -10865,7 +10838,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -11535,7 +11507,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 44,
           "levels": [
             {
@@ -11945,7 +11916,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -12892,7 +12862,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -13372,7 +13341,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -13873,7 +13841,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -14374,7 +14341,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -15012,7 +14978,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 44,
           "levels": [
             {
@@ -15315,7 +15280,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -15953,7 +15917,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -16514,7 +16477,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 45,
           "levels": [
             {
@@ -16833,7 +16795,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -17471,7 +17432,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -18148,7 +18108,6 @@
       "BF stability": true,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -18832,7 +18791,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -19509,7 +19467,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -19989,7 +19946,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -20620,7 +20576,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -21156,7 +21111,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 45,
           "levels": [
             {
@@ -21475,7 +21429,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -22152,7 +22105,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -22829,7 +22781,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -23467,7 +23418,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 45,
           "levels": [
             {
@@ -23786,7 +23736,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 44,
           "levels": [
             {
@@ -24133,7 +24082,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -24671,7 +24619,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -25309,7 +25256,6 @@
       "BF stability": true,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -25993,7 +25939,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -26670,7 +26615,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -27301,7 +27245,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -28241,7 +28184,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -28918,7 +28860,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -29456,7 +29397,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 44,
           "levels": [
             {
@@ -29940,7 +29880,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -30610,7 +30549,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -31564,7 +31502,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 45,
           "levels": [
             {
@@ -31957,7 +31894,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -32518,7 +32454,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -33268,7 +33203,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -33938,7 +33872,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -34576,7 +34509,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -35253,7 +35185,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -35930,7 +35861,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -36607,7 +36537,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 45,
           "levels": [
             {
@@ -37000,7 +36929,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -37954,7 +37882,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -38515,7 +38442,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
@@ -39185,7 +39111,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -39721,7 +39646,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -40668,7 +40592,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 42,
           "levels": [
             {
@@ -41306,7 +41229,6 @@
       "BF stability": false,
       "masses": {
         "scalars": {
-          "canonical_mass_available": false,
           "physical_field_count": 43,
           "levels": [
             {
